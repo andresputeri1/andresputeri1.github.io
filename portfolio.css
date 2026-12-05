@@ -62,14 +62,13 @@ nav {
 }
 
 a {
-  color: #215d4e;
-  text-underline-offset: 0.19em;
-  text-decoration-thickness: 1px;
+  color: #000080;
+  text-decoration: none;
   overflow-wrap: anywhere;
 }
 
 a:hover {
-  color: #172f28;
+  color: #1947a3;
 }
 
 a:focus-visible {
@@ -100,6 +99,11 @@ section {
 .event {
   display: block;
   font-size: 0.89rem;
+}
+
+.other-notes {
+  margin-top: 2rem;
+  font-weight: bold;
 }
 
 footer {
