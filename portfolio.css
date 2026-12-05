@@ -1,0 +1,108 @@
+:root {
+  color-scheme: light;
+  background: #faf9f5;
+  color: #292b28;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 112.5%;
+  line-height: 1.65;
+}
+
+body {
+  margin: 0;
+}
+
+main {
+  box-sizing: border-box;
+  max-width: 43rem;
+  margin-inline: auto;
+  padding: clamp(2rem, 7vw, 5rem) clamp(1.15rem, 5vw, 2.5rem) 3rem;
+}
+
+header {
+  padding-top: 1.15rem;
+  border-top: 2px solid #37594e;
+}
+
+h1, h2 {
+  line-height: 1.2;
+  color: #23352f;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(2.1rem, 6vw, 3.3rem);
+  font-weight: 400;
+  letter-spacing: -0.035em;
+}
+
+h2 {
+  margin: 0 0 0.65rem;
+  font-size: 1.27rem;
+}
+
+p {
+  margin: 0 0 0.85rem;
+}
+
+.affiliation, .event, .format {
+  color: #535951;
+}
+
+.affiliation {
+  margin-top: 0.35rem;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 1.15rem;
+  row-gap: 0.25rem;
+  font-size: 0.93rem;
+}
+
+a {
+  color: #215d4e;
+  text-underline-offset: 0.19em;
+  text-decoration-thickness: 1px;
+  overflow-wrap: anywhere;
+}
+
+a:hover {
+  color: #172f28;
+}
+
+a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 4px;
+}
+
+section {
+  margin-top: 2rem;
+  scroll-margin-top: 1rem;
+}
+
+.notes {
+  margin: 0;
+  padding-left: 1.2rem;
+}
+
+.talks {
+  list-style: none;
+  margin: 0;
+  padding-left: 0;
+}
+
+.talks li + li {
+  margin-top: 0.75rem;
+}
+
+.event {
+  display: block;
+  font-size: 0.89rem;
+}
+
+footer {
+  margin-top: 2.15rem;
+  padding-top: 0.95rem;
+  border-top: 1px solid #cccec4;
+}
