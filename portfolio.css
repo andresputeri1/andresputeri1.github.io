@@ -122,16 +122,8 @@ section {
   display: inline-flex;
   align-items: baseline;
   gap: 0.65rem;
-  padding: 0.45rem 0.7rem;
-  border: 1px solid #cccec4;
-  border-radius: 0.3rem;
   font-size: 1.1rem;
   font-weight: 700;
-}
-
-.blog-post-link:hover,
-.blog-post-link:focus-visible {
-  background: #f4f6f3;
 }
 
 .blog-post-date {
@@ -139,6 +131,21 @@ section {
   margin-top: 0.45rem;
   color: #606560;
   font-size: 0.85rem;
+}
+
+.course-note-list {
+  margin: 0;
+  padding-inline-start: 1.8rem;
+}
+
+.course-note-list li {
+  padding: 0.4rem 0 0.4rem 0.3rem;
+  border-bottom: 1px solid #e3e5df;
+}
+
+.course-note-list li::marker {
+  color: #606560;
+  font-variant-numeric: tabular-nums;
 }
 
 .empty-page {
