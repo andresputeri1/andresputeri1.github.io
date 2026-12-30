@@ -5,7 +5,7 @@
   background: #fff;
   color: #292b28;
   font-family: "Source Sans 3", system-ui, Arial, sans-serif;
-  font-size: 112.5%;
+  font-size: 106.25%;
   line-height: 1.65;
 }
 
@@ -25,9 +25,10 @@ header {
   border-top: 2px solid #37594e;
 }
 
-#expository-articles h3 {
-  font-size: 1rem;
-  margin: 0 0 0.25rem;
+.math-page ul {
+  list-style: disc;
+  margin: 0;
+  padding-inline-start: 1.25em;
 }
 
 h1, h2 {
